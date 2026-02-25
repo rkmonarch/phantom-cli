@@ -1,0 +1,19 @@
+{
+  "name": "phantom-cli",
+  "module": "index.ts",
+  "type": "module",
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "@solana/web3.js": "^1.98.4",
+    "@types/qrcode-terminal": "^0.12.2",
+    "bs58": "^6.0.0",
+    "commander": "^14.0.3",
+    "qrcode-terminal": "^0.12.0",
+    "tweetnacl": "^1.0.3"
+  }
+}
